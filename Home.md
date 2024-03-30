@@ -19,12 +19,12 @@
 </details>
 
 ## What is this?
-This is the wiki for the Discord Custom Bot Kor for Boom Building Corporation Discord server made by Stageddat
-<br>Theres no reason for clone and edit this bot from zero, but who cares, so do what u want to do 😉.
+This is the wiki for the Discord Custom Bot Kor for Boom Building Corporation Discord server.
+<br>There's no reason to clone and edit this bot, but who cares, do whatever you want 😉.
 
 ## For who is this wiki?
 This wiki is made principally for the administrators of Boom Building Corporation Discord server or any nerd who want read this boring thing :D.
 
 ## How use the bot?
 1. Download the bot
-2. Follow [Installation](../README.md/#installation)
+2. Follow [Installation](https://github.com/Stageddat/kor?tab=readme-ov-file#installation)
