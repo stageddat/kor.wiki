@@ -3,7 +3,7 @@
 <details>
 <summary>Wiki Index</summary>
 
-- [Home](home.md)
+- **Home**
 - [Commands](commands.md)
 - Config
 - Troubleshooting
