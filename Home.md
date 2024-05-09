@@ -9,7 +9,7 @@
 - Troubleshooting
   - Facts sync
 - Protocol and guide
-  - Facts
+  - Facts \[OUTDATED\]
     - Adding facts
     - Adding facts from Trivia of Roblox [Island wiki website](https://robloxislands.fandom.com/wiki/Islands_Wiki)
     - Change current number
